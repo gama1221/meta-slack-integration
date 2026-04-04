@@ -1,0 +1,420 @@
+2026-04-03 10:20:20 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 40592 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 10:20:20 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 10:20:20 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 10:20:21 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 10:20:21 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 10:20:21 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 13 ms. Found 0 Redis repository interfaces.
+2026-04-03 10:20:23 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 10:20:23 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 10:20:23 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.542 seconds (process running for 3.496)
+2026-04-03 10:20:23 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 10:20:41 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 21520 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 10:20:41 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 10:20:41 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 10:20:41 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 10:20:41 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 10:20:41 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 13 ms. Found 0 Redis repository interfaces.
+2026-04-03 10:20:43 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 10:20:43 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 10:20:43 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.425 seconds (process running for 3.429)
+2026-04-03 10:20:44 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 10:26:16 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 39684 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 10:26:16 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 10:26:16 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 10:26:17 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 10:26:17 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 10:26:17 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 14 ms. Found 0 Redis repository interfaces.
+2026-04-03 10:26:18 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 10:26:18 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 10:26:18 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.52 seconds (process running for 3.521)
+2026-04-03 10:26:19 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 10:26:31 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 6332 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 10:26:31 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 10:26:31 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 10:26:31 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 10:26:31 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 10:26:31 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 14 ms. Found 0 Redis repository interfaces.
+2026-04-03 10:26:33 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 10:26:33 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 10:26:33 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.43 seconds (process running for 3.464)
+2026-04-03 10:26:34 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 10:28:36 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 13772 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 10:28:36 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 10:28:36 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 10:28:37 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 10:28:37 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 10:28:37 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 13 ms. Found 0 Redis repository interfaces.
+2026-04-03 10:28:39 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 10:28:39 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 10:28:39 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.645 seconds (process running for 3.595)
+2026-04-03 10:28:40 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 10:28:52 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 5900 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 10:28:52 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 10:28:52 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 10:28:52 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 10:28:52 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 10:28:52 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 14 ms. Found 0 Redis repository interfaces.
+2026-04-03 10:28:54 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 10:28:54 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 10:28:54 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.709 seconds (process running for 3.712)
+2026-04-03 10:28:55 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 10:48:06 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 32172 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 10:48:06 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 10:48:06 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 10:48:07 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 10:48:07 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 10:48:07 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 13 ms. Found 0 Redis repository interfaces.
+2026-04-03 10:48:09 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 10:48:09 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 10:48:09 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.802 seconds (process running for 3.834)
+2026-04-03 10:48:10 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 10:48:22 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 41736 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 10:48:22 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 10:48:22 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 10:48:23 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 10:48:23 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 10:48:23 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 16 ms. Found 0 Redis repository interfaces.
+2026-04-03 10:48:25 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 10:48:25 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 10:48:25 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.781 seconds (process running for 3.791)
+2026-04-03 10:48:26 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 11:00:05 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 17168 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 11:00:05 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 11:00:05 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 11:00:06 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 11:00:06 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 11:00:06 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 15 ms. Found 0 Redis repository interfaces.
+2026-04-03 11:00:08 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 11:00:08 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 11:00:08 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.402 seconds (process running for 3.425)
+2026-04-03 11:00:09 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 11:00:21 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 35612 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 11:00:21 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 11:00:21 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 11:00:21 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 11:00:21 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 11:00:21 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 13 ms. Found 0 Redis repository interfaces.
+2026-04-03 11:00:23 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 11:00:23 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 11:00:23 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.542 seconds (process running for 3.535)
+2026-04-03 11:00:24 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 11:21:20 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 22880 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 11:21:20 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 11:21:20 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 11:21:21 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 11:21:21 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 11:21:21 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 14 ms. Found 0 Redis repository interfaces.
+2026-04-03 11:21:22 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 11:21:22 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 11:21:22 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.317 seconds (process running for 3.269)
+2026-04-03 11:21:23 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 11:21:35 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 31428 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 11:21:35 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 11:21:35 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 11:21:35 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 11:21:35 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 11:21:35 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 13 ms. Found 0 Redis repository interfaces.
+2026-04-03 11:21:37 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 11:21:37 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 11:21:37 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.509 seconds (process running for 3.477)
+2026-04-03 11:21:38 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 11:32:01 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 36520 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 11:32:01 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 11:32:01 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 11:32:01 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 11:32:01 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 11:32:01 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 13 ms. Found 0 Redis repository interfaces.
+2026-04-03 11:32:03 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 11:32:03 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 11:32:03 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.472 seconds (process running for 3.473)
+2026-04-03 11:32:04 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 11:32:16 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 2972 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 11:32:16 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 11:32:16 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 11:32:17 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 11:32:17 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 11:32:17 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 13 ms. Found 0 Redis repository interfaces.
+2026-04-03 11:32:19 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 11:32:19 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 11:32:19 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.647 seconds (process running for 3.632)
+2026-04-03 11:32:20 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 11:34:36 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 33756 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 11:34:36 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 11:34:36 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 11:34:37 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 11:34:37 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 11:34:37 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 15 ms. Found 0 Redis repository interfaces.
+2026-04-03 11:34:38 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 11:34:38 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 11:34:38 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 3.034 seconds (process running for 4.101)
+2026-04-03 11:34:39 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 11:34:51 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 39520 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 11:34:51 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 11:34:51 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 11:34:52 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 11:34:52 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 11:34:52 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 15 ms. Found 0 Redis repository interfaces.
+2026-04-03 11:34:53 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 11:34:53 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 11:34:53 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.556 seconds (process running for 3.496)
+2026-04-03 11:34:54 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 11:41:30 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 9392 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 11:41:30 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 11:41:30 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 11:41:31 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 11:41:31 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 11:41:31 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 13 ms. Found 0 Redis repository interfaces.
+2026-04-03 11:41:33 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 11:41:33 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 11:41:33 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.617 seconds (process running for 3.595)
+2026-04-03 11:41:33 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 11:41:45 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 36336 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 11:41:45 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 11:41:45 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 11:41:46 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 11:41:46 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 11:41:46 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 14 ms. Found 0 Redis repository interfaces.
+2026-04-03 11:41:48 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 11:41:48 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 11:41:48 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.659 seconds (process running for 3.659)
+2026-04-03 11:41:49 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 12:31:31 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 29340 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 12:31:31 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 12:31:31 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 12:31:32 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 12:31:32 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 12:31:32 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 20 ms. Found 0 Redis repository interfaces.
+2026-04-03 12:31:33 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 12:31:33 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 12:31:33 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.663 seconds (process running for 3.82)
+2026-04-03 12:31:34 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 12:31:50 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 38636 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 12:31:50 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 12:31:50 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 12:31:51 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 12:31:51 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 12:31:51 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 26 ms. Found 0 Redis repository interfaces.
+2026-04-03 12:31:53 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 12:31:53 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 12:31:53 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 3.4 seconds (process running for 4.818)
+2026-04-03 12:31:54 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 14:14:22 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 39596 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 14:14:22 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 14:14:22 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 14:14:22 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 14:14:22 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 14:14:22 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 12 ms. Found 0 Redis repository interfaces.
+2026-04-03 14:14:24 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 14:14:24 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 14:14:24 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.617 seconds (process running for 3.831)
+2026-04-03 14:14:25 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 14:14:53 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 41300 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 14:14:53 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 14:14:53 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 14:14:53 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 14:14:53 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 14:14:53 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 15 ms. Found 0 Redis repository interfaces.
+2026-04-03 14:14:55 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 14:14:55 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 14:14:55 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.281 seconds (process running for 3.294)
+2026-04-03 14:14:57 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 14:19:41 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 42928 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 14:19:41 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 14:19:41 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 14:19:42 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 14:19:42 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 14:19:42 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 13 ms. Found 0 Redis repository interfaces.
+2026-04-03 14:19:44 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 14:19:44 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 14:19:44 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.841 seconds (process running for 3.879)
+2026-04-03 14:19:45 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 14:19:57 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 39600 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 14:19:57 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 14:19:57 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 14:19:58 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 14:19:58 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 14:19:58 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 13 ms. Found 0 Redis repository interfaces.
+2026-04-03 14:19:59 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 14:19:59 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 14:19:59 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.622 seconds (process running for 3.643)
+2026-04-03 14:20:00 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 15:11:55 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 14156 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 15:11:55 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 15:11:55 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 15:11:56 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 15:11:56 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 15:11:56 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 14 ms. Found 0 Redis repository interfaces.
+2026-04-03 15:11:57 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 15:11:57 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 15:11:57 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.17 seconds (process running for 3.2)
+2026-04-03 15:11:58 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 15:12:10 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 23648 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 15:12:10 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 15:12:10 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 15:12:10 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 15:12:10 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 15:12:10 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 22 ms. Found 0 Redis repository interfaces.
+2026-04-03 15:12:12 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 15:12:12 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 15:12:12 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.202 seconds (process running for 3.229)
+2026-04-03 15:12:13 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 15:18:18 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 39492 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 15:18:18 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 15:18:18 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 15:18:18 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 15:18:18 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 15:18:18 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 21 ms. Found 0 Redis repository interfaces.
+2026-04-03 15:18:20 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 15:18:20 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 15:18:20 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.632 seconds (process running for 3.659)
+2026-04-03 15:18:21 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 15:18:32 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 40184 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 15:18:32 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 15:18:32 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 15:18:33 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 15:18:33 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 15:18:33 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 19 ms. Found 0 Redis repository interfaces.
+2026-04-03 15:18:34 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 15:18:34 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 15:18:34 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.304 seconds (process running for 3.346)
+2026-04-03 15:18:35 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 15:25:01 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 9684 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 15:25:01 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 15:25:01 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 15:25:02 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 15:25:02 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 15:25:02 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 19 ms. Found 0 Redis repository interfaces.
+2026-04-03 15:25:04 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 15:25:04 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 15:25:04 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.537 seconds (process running for 3.587)
+2026-04-03 15:25:05 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 15:25:17 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 34608 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 15:25:17 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 15:25:17 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 15:25:17 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 15:25:17 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 15:25:17 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 18 ms. Found 0 Redis repository interfaces.
+2026-04-03 15:25:19 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 15:25:19 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 15:25:19 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.396 seconds (process running for 3.396)
+2026-04-03 15:25:20 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 15:37:01 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 35608 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 15:37:01 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 15:37:01 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 15:37:01 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 15:37:01 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 15:37:01 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 20 ms. Found 0 Redis repository interfaces.
+2026-04-03 15:37:03 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 15:37:03 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 15:37:03 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.46 seconds (process running for 3.519)
+2026-04-03 15:37:04 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 15:37:16 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 8048 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 15:37:16 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 15:37:16 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 15:37:17 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 15:37:17 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 15:37:17 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 14 ms. Found 0 Redis repository interfaces.
+2026-04-03 15:37:18 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 15:37:18 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 15:37:18 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.25 seconds (process running for 3.298)
+2026-04-03 15:37:19 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 15:54:24 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 31368 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 15:54:24 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 15:54:24 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 15:54:24 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 15:54:24 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 15:54:24 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 18 ms. Found 0 Redis repository interfaces.
+2026-04-03 15:54:26 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 15:54:26 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 15:54:26 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.794 seconds (process running for 4.039)
+2026-04-03 15:54:27 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 15:54:40 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 10208 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 15:54:40 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 15:54:40 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 15:54:40 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 15:54:40 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 15:54:40 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 18 ms. Found 0 Redis repository interfaces.
+2026-04-03 15:54:42 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 15:54:42 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 15:54:42 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.635 seconds (process running for 3.64)
+2026-04-03 15:54:43 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 16:02:10 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 14032 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 16:02:10 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 16:02:10 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 16:02:11 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 16:02:11 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 16:02:11 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 20 ms. Found 0 Redis repository interfaces.
+2026-04-03 16:02:12 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 16:02:12 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 16:02:12 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.202 seconds (process running for 3.264)
+2026-04-03 16:02:13 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 16:02:25 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 35480 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 16:02:25 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 16:02:25 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 16:02:25 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 16:02:25 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 16:02:25 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 14 ms. Found 0 Redis repository interfaces.
+2026-04-03 16:02:27 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 16:02:27 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 16:02:27 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.382 seconds (process running for 3.409)
+2026-04-03 16:02:28 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 16:08:10 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 30084 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 16:08:10 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 16:08:10 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 16:08:11 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 16:08:11 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 16:08:11 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 19 ms. Found 0 Redis repository interfaces.
+2026-04-03 16:08:12 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 16:08:12 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 16:08:12 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.672 seconds (process running for 3.778)
+2026-04-03 16:08:13 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 16:08:26 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 23576 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 16:08:26 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 16:08:26 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 16:08:26 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 16:08:26 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 16:08:26 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 19 ms. Found 0 Redis repository interfaces.
+2026-04-03 16:08:28 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 16:08:28 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 16:08:28 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.717 seconds (process running for 3.79)
+2026-04-03 16:08:29 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 16:12:05 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 36040 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 16:12:05 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 16:12:05 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 16:12:05 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 16:12:05 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 16:12:05 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 18 ms. Found 0 Redis repository interfaces.
+2026-04-03 16:12:07 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 16:12:07 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 16:12:07 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.677 seconds (process running for 3.752)
+2026-04-03 16:12:08 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 16:12:20 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 18412 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 16:12:20 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 16:12:20 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 16:12:21 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 16:12:21 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 16:12:21 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 20 ms. Found 0 Redis repository interfaces.
+2026-04-03 16:12:23 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 16:12:23 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 16:12:23 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 3.226 seconds (process running for 4.355)
+2026-04-03 16:12:24 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 17:23:15 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 37804 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 17:23:15 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 17:23:15 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 17:23:16 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 17:23:16 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 17:23:16 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 19 ms. Found 0 Redis repository interfaces.
+2026-04-03 17:23:18 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 17:23:18 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 17:23:18 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.834 seconds (process running for 4.107)
+2026-04-03 17:23:19 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer
+2026-04-03 17:23:33 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Starting SchoolCommonApplicationTests using Java 17.0.12 with PID 13668 (started by getinetamare in C:\Users\getinetamare\Desktop\Projects\CBE\cbe-school\school-common)
+2026-04-03 17:23:33 [main] DEBUG c.c.s.c.SchoolCommonApplicationTests - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-03 17:23:33 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-04-03 17:23:33 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-03 17:23:33 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-03 17:23:33 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 20 ms. Found 0 Redis repository interfaces.
+2026-04-03 17:23:35 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Starting RedisMessageListenerContainer...
+2026-04-03 17:23:35 [main] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Postpone listening for Redis messages until actual listeners are added
+2026-04-03 17:23:35 [main] INFO  c.c.s.c.SchoolCommonApplicationTests - Started SchoolCommonApplicationTests in 2.915 seconds (process running for 4.088)
+2026-04-03 17:23:36 [SpringApplicationShutdownHook] DEBUG o.s.d.r.l.RedisMessageListenerContainer - Stopped RedisMessageListenerContainer

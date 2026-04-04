@@ -1,0 +1,130 @@
+# application.yml - Reactive Redis Configuration
+server:
+  port: 8081
+
+spring:
+  application:
+    name: school-common
+
+  # Reactive Redis Configuration
+#  data:
+#    redis:
+#      host: localhost
+#      port: 6379
+#      password:  # Set if Redis has password
+#      database: 0
+#      timeout: 6000ms  # Connection timeout
+#      lettuce:
+#        pool:
+#          max-active: 8
+#          max-idle: 8
+#          min-idle: 0
+#          max-wait: -1ms
+#        shutdown-timeout: 100ms
+
+  # Autoconfigure exclusions for reactive
+  autoconfigure:
+    exclude:
+      # Exclude JDBC and JPA (not needed for reactive)
+      - org.springframework.boot.autoconfigure.jdbc.DataSourceAutoConfiguration
+      - org.springframework.boot.autoconfigure.orm.jpa.HibernateJpaAutoConfiguration
+      - org.springframework.boot.autoconfigure.data.jpa.JpaRepositoriesAutoConfiguration
+      # Exclude MVC (since we're using WebFlux)
+      - org.springframework.boot.autoconfigure.web.servlet.WebMvcAutoConfiguration
+      - org.springframework.boot.autoconfigure.web.servlet.error.ErrorMvcAutoConfiguration
+      # Keep Redis reactive auto configuration (don't exclude it)
+      # - org.springframework.boot.autoconfigure.data.redis.RedisAutoConfiguration  # REMOVED - we need this for reactive
+
+  # WebFlux configuration
+  webflux:
+    base-path: /api  # Optional: set base path for all reactive endpoints
+    format:
+      date: yyyy-MM-dd
+      date-time: yyyy-MM-dd HH:mm:ss
+      time: HH:mm:ss
+
+  # Codec configuration for WebFlux
+  codec:
+    max-in-memory-size: 10MB  # Limit request/response size
+
+# Reactor configuration
+reactor:
+  # Netty server configuration (WebFlux uses Netty by default)
+  netty:
+    http:
+      server:
+        # Connection timeout
+        idle-timeout: 30s
+        # Request timeout
+        request-timeout: 30s
+        # Max initial line length
+        max-initial-line-length: 4096
+        # Max header size
+        max-header-size: 8192
+        # Max chunk size
+        max-chunk-size: 8192
+
+# Logging configuration for reactive
+logging:
+  level:
+    com.cbe.smps: DEBUG  # More detailed for development
+
+    # Root
+    root: INFO
+
+    # Spring reactive
+#    org.springframework: WARN
+#    org.springframework.web: INFO  # Changed to INFO to see reactive routes
+#    org.springframework.web.reactive: DEBUG  # Add reactive debugging
+#    org.springframework.web.server: DEBUG
+#    org.springframework.web.reactive.function.client: DEBUG
+
+    # Netty (replaces Tomcat/Catalina)
+    io.netty: WARN
+    reactor.netty: INFO
+
+    # Redis reactive
+    org.springframework.data.redis: DEBUG
+    io.lettuce.core: INFO
+
+    # Reactor
+    reactor: INFO
+
+    # Error handling
+    org.springframework.boot.autoconfigure.web.reactive.error.DefaultErrorWebExceptionHandler: ERROR
+
+  # Pattern for console logging (simpler format)
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} %-5level [%thread] %logger{36} - %msg%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+
+  # Log file configuration (optional)
+  file:
+    name: logs/school-common.log
+    max-size: 10MB
+    max-history: 30
+
+# Management endpoints (optional)
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+      base-path: /actuator
+  endpoint:
+    health:
+      show-details: always
+      probes:
+        enabled: true  # Enable Kubernetes probes
+
+# Swagger/OpenAPI configuration for WebFlux
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+    enabled: true
+  swagger-ui:
+    path: /swagger-ui.html
+    enabled: true
+    url: /v3/api-docs
+    operationsSorter: method
+    tagsSorter: alpha

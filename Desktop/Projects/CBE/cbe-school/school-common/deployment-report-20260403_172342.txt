@@ -1,0 +1,37 @@
+DEPLOYMENT REPORT (Checksum-Based)
+=================================
+Date: 2026-04-03 17:23:42
+JAR File: school-common-0.0.1.jar
+JAR Size:  KB
+New Checksum: ac198cb1be3c52f7ab5b23c785dd33df
+Previous Checksum: 0d42c8d3bf3e29b5d10eb295e51e0579
+
+SERVICE DEPLOYMENT DETAILS:
+==========================
+
+Service: school-config
+  Libs directory: Exists
+  Removed: school-common-0.0.1.jar ( KB)
+  Old JARs removed: 1
+  Status: SUCCESS
+  Deployed: school-common-0.0.1.jar ( KB)
+  Location: /c/Users/getinetamare/Desktop/Projects/CBE/cbe-school/school-config/libs
+  Checksum: ac198cb1be3c52f7ab5b23c785dd33df
+
+Service: school-document
+  Libs directory: Exists
+  Removed: school-common-0.0.1.jar ( KB)
+  Old JARs removed: 1
+  Status: SUCCESS
+  Deployed: school-common-0.0.1.jar ( KB)
+  Location: /c/Users/getinetamare/Desktop/Projects/CBE/cbe-school/school-document/libs
+  Checksum: ac198cb1be3c52f7ab5b23c785dd33df
+
+Service: school-reporting
+  Libs directory: Exists
+  Removed: school-common-0.0.1.jar ( KB)
+  Old JARs removed: 1
+  Status: SUCCESS
+  Deployed: school-common-0.0.1.jar ( KB)
+  Location: /c/Users/getinetamare/Desktop/Projects/CBE/cbe-school/school-reporting/libs
+  Checksum: ac198cb1be3c52f7ab5b23c785dd33df
